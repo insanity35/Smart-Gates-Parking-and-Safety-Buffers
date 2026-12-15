@@ -20,7 +20,7 @@ This project is dedicated to the glory of God. Every mile driven and every line 
 This is our first mod ever, so please extend us some grace! 
 *— Built by a driver, for drivers.*
 
-[h2]🚚 Check Out Our Other Mods[/h2]
+## 🚚 Check Out Our Other Mods
 [list]
 * ** SGSB (Faster Gate Openings & Realistic Yards):[/b]
 https://steamcommunity.com/sharedfiles/filedetails/?id=3764824734
