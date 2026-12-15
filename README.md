@@ -22,15 +22,15 @@ This is our first mod ever, so please extend us some grace!
 
 [h2]🚚 Check Out Our Other Mods[/h2]
 [list]
-[*] [b]SGSB (Faster Gate Openings & Realistic Yards):[/b]
+* ** SGSB (Faster Gate Openings & Realistic Yards):[/b]
 https://steamcommunity.com/sharedfiles/filedetails/?id=3764824734
-[*] [b]C.O.A.T (Color Overhaul for Autos & Trucks):[/b]
+* ** C.O.A.T (Color Overhaul for Autos & Trucks):[/b]
 https://steamcommunity.com/sharedfiles/filedetails/?id=3820362300
-[*] [b]AMP (ATS Map Project):[/b]
+* ** AMP (ATS Map Project):[/b]
 https://steamcommunity.com/sharedfiles/filedetails/?id=3833880342
-[*] [b] S.M.A.R.T (Smooth Merging & AI Roadway Traffic)[/b]
+* ** S.M.A.R.T (Smooth Merging & AI Roadway Traffic)[/b]
 https://steamcommunity.com/sharedfiles/filedetails/?id=3856918339
-[*] [b]International 9800i Cabover:[/b]
+* ** International 9800i Cabover:[/b]
 https://steamcommunity.com/sharedfiles/filedetails/?id=3841709647
 * ** Updated Mod Truck Project(K100 & 9800i):
 https://www.mediafire.com/folder/1r3djnxjvdez9/Ats+Truck+Updates
