@@ -30,7 +30,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=3820362300
 https://steamcommunity.com/sharedfiles/filedetails/?id=3833880342
 * ** S.M.A.R.T (Smooth Merging & AI Roadway Traffic)[/b]
 https://steamcommunity.com/sharedfiles/filedetails/?id=3856918339
-* ** International 9800i Cabover:[/b]
+* ** International 9800 Cabover:[/b]
 https://steamcommunity.com/sharedfiles/filedetails/?id=3841709647
 * ** Updated Mod Truck Project(K100 & 9800i):
 https://www.mediafire.com/folder/1r3djnxjvdez9/Ats+Truck+Updates
